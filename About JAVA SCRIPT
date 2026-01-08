@@ -1,0 +1,158 @@
+//! write a function to find the square of a number
+
+function square(a,b){
+  return a**b;
+}
+console.log(square(25,2));
+
+//!write a function to find factorialof a number
+function factorial(a){
+    if (a<0){
+        return "not a number";
+    }
+    let fact = 1;
+    for (let i=1;i<=a;i++){
+        fact =fact *i;
+    }
+    return fact;
+}
+console.log(factorial(5));
+
+//!write a function to find largest of three numbers
+function larg(p,r,k){
+    if (p>r && r>k){
+        return "p largest";
+    }
+    else if (r>k && k>p){
+        return "r largest";
+    }
+    else{
+        return "k largest";
+    }
+
+}
+console.log(larg(2,1,5));
+
+//!write a function for fibonacci series
+function fibonacci(n){
+    let a=0;
+    let b=1;
+let result=[];
+    for (let i=2;i<n;i++){
+result.push(a);
+        let sum =a+b;
+        a=b;
+        b=sum;
+    }
+return result;
+}
+console.log(fibonacci(10));
+ 
+//?string methods
+//chect whether the character is present in string or not
+let str="rakesh";
+console.log(str.includes("h"));
+//count vowels in a string
+let str1="rakesh kumar RAKESHKUMAR";
+let count =0;
+let vowels ="aeiouAEIOU"; 
+    for (let i=0;i<=str1.length;i++){
+      if (vowels.includes(str1[i])) {
+            count++;
+        }
+    }
+console.log (count);
+//remove extra spaces in a string
+let str2="     rakeshkumar   ";
+console.log(str2);
+console.log( str2.trim());
+
+//reverse a string and check palindrome or not
+
+let rk = "abab";
+let reverse = rk.split("").reverse().join("");
+
+if( rk === reverse){
+    console.log("is a palindrome number");
+}else{
+    console.log("is not a palindrome number");
+}
+
+//! STRING METHODS
+ 
+// Find the length of a string
+let srt4="rakeshkumarnani";
+console.log( srt4.length);
+ 
+// Convert string to uppercase
+let srt5="rakeshkumar nani";
+console.log( srt5.toUpperCase());
+ 
+// Convert string to lowercase
+let srt6="SAIKUMAR";
+console.log( srt6.toLowerCase());
+ 
+// Check whether a string contains a word
+let srt7="saikumar raki"
+console.log( srt7.includes("rakesh"));
+ 
+// Get first and last character of a string
+let srt8="saikumarr rakeshkumar";
+console.log(srt8.at(0));
+console.log(srt8.at(-1));
+
+let character="sairaki"
+console.log( character.charAt(6));
+ 
+// Reverse a string
+let srtt="rakeshkumar";
+let reverse1=srtt.split("").reverse().join("");
+console.log(reverse1);
+if( srtt === reverse){
+    console.log("is a palindrome number");
+}else{
+    console.log("is not a palindrome number");
+}
+
+// Check whether a string is palindrome
+ 
+// Count vowels in a string
+let srt10="ganeshmajnu";
+let count1=0;
+let vowels1="aeiouAEIOU";
+for(let j=0;j<=srt10.length-1;j++){
+    if(vowels1.includes(srt10[j]))
+    count1 ++;
+
+}
+console.log(count1);
+
+ 
+// Replace a word in a string
+let srt11="      this is a java scrpit"
+console.log( srt11.replace("java","js"));
+ 
+// Remove spaces from a string
+console.log( srt11.trim());
+ 
+// Find longest word in a sentence
+let str12 = " welcome to my worldjavascrpit";
+ 
+let words = str12.split(" ");
+let longestWord = words[0];
+ 
+for(let i=1; i<words.length;i++){
+    if(words[i].length > longestWord.length){
+        longestWord = words[i];
+    }
+}
+console.log(longestWord);  
+ 
+// Capitalize first letter of each word
+let str13 = "honest thing";
+let cap = str13.split(" ");
+for (let i = 0; i < cap.length; i++) {
+  cap[i] = cap[i][0].toUpperCase() + cap[i].slice(1);
+}
+console.log(cap.join(" "));
+ 
